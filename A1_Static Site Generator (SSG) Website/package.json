@@ -1,0 +1,21 @@
+{
+  "name": "halo-character-field-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive Halo character field guide built with Tailwind CSS.",
+  "scripts": {
+    "build": "tailwindcss -i ./input.css -o ./style.css --minify",
+    "dev": "tailwindcss -i ./input.css -o ./style.css --watch",
+    "watch:ts": "tsc --watch --preserveWatchOutput",
+    "watch:css": "tailwindcss -i ./input.css -o ./style.css --watch=always",
+    "watch": "concurrently -n TS,CSS -c blue,magenta \"npm:watch:ts\" \"npm:watch:css\"",
+    "go": "npm run dev -- --open"
+    
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "concurrently": "^10.0.6",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2"
+  }
+}
